@@ -3102,7 +3102,7 @@
 				)
 			)
 		)
-		(property "Value" "DIN harness"
+		(property "Value" "DIN Harness"
 			(at 15 5.72 0)
 			(layer "F.SilkS")
 			(uuid "b6d42990-bf9f-4a89-a895-1e7a273f02bf")

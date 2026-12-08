@@ -3325,7 +3325,7 @@
 				)
 			)
 		)
-		(property "Value" "DIN harness"
+		(property "Value" "DIN Harness"
 			(at 63.5 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3497,7 +3497,7 @@
 				)
 			)
 		)
-		(property "Value" "DIN harness"
+		(property "Value" "DIN Harness"
 			(at 63.5 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
