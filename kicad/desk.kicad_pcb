@@ -1490,9 +1490,9 @@
 		(descr "Terminal Block Phoenix MKDS-1,5-7, 7 pins, pitch 5mm, size 35x9.8mm, drill diameter 1.3mm, pad diameter 2.6mm, http://www.farnell.com/datasheets/100425.pdf")
 		(tags "THT Terminal Block Phoenix MKDS-1,5-7 pitch 5mm size 35x9.8mm drill 1.3mm pad 2.6mm")
 		(property "Reference" "J4"
-			(at 15 -6.32 0)
+			(at 15 -4 0)
 			(layer "F.SilkS")
-			(uuid "8f362a2a-b25c-4851-844a-938fe1f4d643")
+			(uuid "d77d9b46-a556-41c6-9b94-584b6660c0a0")
 			(effects
 				(font
 					(size 1 1)
@@ -1500,10 +1500,10 @@
 				)
 			)
 		)
-		(property "Value" "DIN harness"
-			(at 15 5.72 0)
+		(property "Value" "DIN Harness"
+			(at 19.5 -8.5 0)
 			(layer "F.SilkS")
-			(uuid "4fe1d40c-afdb-437a-ac8e-0c2337b72de5")
+			(uuid "23198f28-af25-4bba-9333-b6b68ea2c2f2")
 			(effects
 				(font
 					(size 1 1)
@@ -1515,7 +1515,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f396d8f0-672a-4f14-9e8a-b501e26daa18")
+			(uuid "df26338d-45c9-445e-87ae-783e3fc3aafe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1526,7 +1526,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "271159c3-c380-4e32-91e6-b92dc5fab73b")
+			(uuid "03fa6b86-9109-4932-bcdb-04475cd1aaae")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4684,9 +4684,9 @@
 		(uuid "253a2e60-9b73-5fd9-ad78-42b61b5daff4")
 	)
 	(gr_text "BRN   RED  WHT   YEL   BLK   GRN   BLU"
-		(at 114 104 0)
+		(at 113.5 158.5 0)
 		(layer "F.SilkS")
-		(uuid "a17a05d7-b2fc-4862-acfc-d9e9b1734396")
+		(uuid "0756f12b-0483-4511-8a4b-b9c3cf2367d9")
 		(effects
 			(font
 				(size 1 1)
@@ -4696,9 +4696,9 @@
 		)
 	)
 	(gr_text "BRN   RED  WHT   YEL   BLK   GRN   BLU"
-		(at 114 144 0)
+		(at 114 104 0)
 		(layer "F.SilkS")
-		(uuid "0756f12b-0483-4511-8a4b-b9c3cf2367d9")
+		(uuid "a17a05d7-b2fc-4862-acfc-d9e9b1734396")
 		(effects
 			(font
 				(size 1 1)
@@ -4719,8 +4719,8 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "Standing Bench V1 8/14/26\ngithub.com/scottdube/deskhack"
-		(at 150 158.5 0)
+	(gr_text "Standing Bench V1 12/8/26\ngithub.com/scottdube/deskhack"
+		(at 106 148 90)
 		(layer "F.SilkS")
 		(uuid "66e9768d-230f-4cc4-900e-28b066b67e74")
 		(effects
