@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+  width="15.0000mm" height="5.5000mm" viewBox="0 0 15.0000 5.5000">
+<title>mask opening test - deskhack V1</title>
+<g fill="#000000" fill-opacity="1" stroke="none">
+  <circle cx="1.4000" cy="1.5500" r="0.8500"/>
+  <circle cx="3.9400" cy="1.5500" r="0.8500"/>
+  <circle cx="6.4800" cy="1.5500" r="0.8500"/>
+  <circle cx="9.0200" cy="1.5500" r="0.8500"/>
+  <circle cx="11.5600" cy="1.5500" r="0.8500"/>
+  <circle cx="1.8000" cy="4.1500" r="1.3000"/>
+  <circle cx="6.8000" cy="4.1500" r="1.3000"/>
+  <rect x="10.5000" y="2.9000" width="2.5000" height="2.5000"/>
+</g>
+</svg>
