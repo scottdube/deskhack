@@ -20,6 +20,18 @@
 set -euo pipefail
 
 CLI=/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli
+
+# Python is pinned, not taken from PATH. The legend raster needs Pillow, and
+# on 2026-12-07 a bare "python3" resolved to PlatformIO's penv (no Pillow),
+# which put itself first on PATH; the export died at the raster step.
+# /usr/bin/python3 is the one with Pillow on this laptop. Checked up front so
+# a missing Pillow fails before any file is written, not halfway through.
+PY=/usr/bin/python3
+if ! "$PY" -c 'import PIL' 2>/dev/null; then
+    echo "ERROR: $PY cannot import PIL (Pillow). Install it for that python:"
+    echo "  $PY -m pip install --user Pillow"
+    exit 1
+fi
 HERE="$(cd "$(dirname "$0")" && pwd)"
 PCB="$HERE/desk.kicad_pcb"
 OUT="${1:-$HERE/gerbers}"
@@ -214,7 +226,7 @@ fi
 DPI=1200
 # Board extents from Edge.Cuts, in inches. Skip '%' lines so the format spec
 # (%FSLAX46Y46*%) is not mistaken for a coordinate -- it matches X46Y46.
-_dims=$(python3 - "$OUT/desk-Edge_Cuts.gbr" <<'PY'
+_dims=$("$PY" - "$OUT/desk-Edge_Cuts.gbr" <<'PY'
 import re, sys
 xs=[]; ys=[]
 for line in open(sys.argv[1]):
@@ -275,7 +287,7 @@ fi
 # does not fire the laser, and the opaque board-sized rectangle is what gives
 # the object its exact extents for camera registration -- crop it to the ink and
 # that reference is gone.
-python3 - "$OUT/silkscreen_${DPI}dpi.png" "$DPI" <<'PY'
+"$PY" - "$OUT/silkscreen_${DPI}dpi.png" "$DPI" <<'PY'
 import sys
 try:
     from PIL import Image
@@ -322,7 +334,7 @@ PY
 
 # Guard: the raster must come out board-sized, or it will not register against
 # soldermask.svg. gerbv silently applies a 2% border if --border is dropped.
-python3 - "$OUT/silkscreen_${DPI}dpi.png" "$DPI" "$_w" "$_h" <<'PY'
+"$PY" - "$OUT/silkscreen_${DPI}dpi.png" "$DPI" "$_w" "$_h" <<'PY'
 import struct, sys
 png, dpi, w_in, h_in = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4])
 d = open(png,'rb').read()
